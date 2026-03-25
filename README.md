@@ -157,12 +157,13 @@ pytest --cov=app --cov-report=html
 ## Related
 
 - [API Testing Toolkit](https://github.com/Spinov001/api-testing-toolkit) — Test your API endpoints
-- [API Rate Limiter](https://github.com/Spinov001/api-rate-limiter) — Add rate limiting
-- [Python Security Tools](https://github.com/Spinov001/python-security-tools) — Audit dependencies
-- [Awesome Developer Tools 2026](https://github.com/Spinov001/awesome-developer-tools-2026) — 100+ tools
+- [GitHub Actions Templates](https://github.com/spinov001-art/github-actions-templates) — CI/CD workflows
+- [Python Web Scraper Template](https://github.com/spinov001-art/python-web-scraper-template) — Scraper template
+- [Python Telegram Bot Template](https://github.com/spinov001-art/python-telegram-bot-template) — Telegram bot
+- [Awesome Free APIs 2026](https://github.com/spinov001-art/awesome-free-apis-2026) — 150+ free APIs
 
 ## Author
 
-**Alex Spinov** — [GitHub](https://github.com/Spinov001) | [Dev.to](https://dev.to/0012303) | [Portfolio](https://spinov001-art.github.io)
+**Aleksej Spinov** — [GitHub](https://github.com/spinov001-art) | [Dev.to](https://dev.to/spinov001) | Spinov001@gmail.com
 
-⭐ Star if useful!
+Star if useful!
