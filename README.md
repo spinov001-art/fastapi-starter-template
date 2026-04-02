@@ -167,3 +167,11 @@ pytest --cov=app --cov-report=html
 **Aleksej Spinov** — [GitHub](https://github.com/spinov001-art) | [Dev.to](https://dev.to/spinov001) | Spinov001@gmail.com
 
 Star if useful!
+
+---
+
+## Need Custom Data Solution?
+
+I build custom scrapers, data pipelines, and automation tools — delivered in **48 hours for $250 flat rate.**
+
+**Reply by Friday for a priority slot** — email [spinov001@gmail.com](mailto:spinov001@gmail.com) or browse [88+ ready-made scrapers](https://apify.com/knotless_cadence)
